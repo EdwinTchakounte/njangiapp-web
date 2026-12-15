@@ -66,8 +66,8 @@ export const APP_VERSION = process.env.NEXT_PUBLIC_APP_VERSION?.trim() || "0.3.0
  */
 export const GUIDES_BASE_URL = `${MEDIA_URL}/nkap-media/public/guides`;
 export const GUIDES = [
-  { id: "bureau", file: "NjangiApp_Guide_bureau_FR.pdf", pages: 80 },
-  { id: "adherent", file: "NjangiApp_Guide_adherent_FR.pdf", pages: 53 },
+  { id: "bureau", file: "NjangiApp_Guide_bureau_FR.pdf", pages: 26 },
+  { id: "adherent", file: "NjangiApp_Guide_adherent_FR.pdf", pages: 21 },
 ] as const;
 export type GuideId = (typeof GUIDES)[number]["id"];
 

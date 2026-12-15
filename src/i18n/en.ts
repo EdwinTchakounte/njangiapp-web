@@ -599,7 +599,7 @@ const en: Dict = {
   guidesPage: {
     title: "User guides",
     lead: "Two illustrated, step-by-step guides: for the board and for every member. Read them on screen, print them or share them in the association's WhatsApp group.",
-    updated: "Updated in October 2026",
+    updated: "Updated in December 2026",
     pages: "{n} pages",
     size: "Size",
     download: "Download the PDF",

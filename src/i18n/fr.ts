@@ -598,7 +598,7 @@ const fr = {
   guidesPage: {
     title: "Guides d'utilisation",
     lead: "Deux guides illustrés, pas à pas : pour le bureau et pour chaque membre. À lire à l'écran, à imprimer ou à partager sur le groupe WhatsApp de la réunion.",
-    updated: "Mis à jour en octobre 2026",
+    updated: "Mis à jour en décembre 2026",
     pages: "{n} pages",
     size: "Taille",
     download: "Télécharger le PDF",

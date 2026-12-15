@@ -49,13 +49,13 @@ export function KeyFigure({
   className?: string;
 }) {
   return (
-    <section className={cx("ui-card relative flex flex-col overflow-hidden rounded-card border border-line bg-[linear-gradient(180deg,var(--color-green-soft)_0%,#fff_70%)] p-5 shadow-soft sm:p-6", className)}>
+    <section className={cx("ui-card @container relative flex flex-col overflow-hidden rounded-card border border-line bg-[linear-gradient(180deg,var(--color-green-soft)_0%,#fff_70%)] p-5 shadow-soft sm:p-6", className)}>
       <span className="bg-brand absolute inset-x-0 top-0 h-1" aria-hidden="true" />
       <div className="flex items-center gap-3">
         {icon && <IconBubble icon={icon} tone="green" size="sm" className="bg-white shadow-soft" />}
         <p className="text-[15px] font-semibold text-muted">{label}</p>
       </div>
-      <p className="num mt-3 break-words font-display text-[32px] font-extrabold leading-[1.1] tracking-[-0.03em] text-green-strong sm:text-[38px]">
+      <p className="num mt-3 break-words font-display text-[clamp(22px,13cqi,38px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-green-strong">
         <AmountText value={value} />
       </p>
       {hint && <p className="mt-1 text-[14.5px] text-muted">{hint}</p>}

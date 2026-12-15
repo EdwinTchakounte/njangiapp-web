@@ -24,7 +24,7 @@ describe("guides d'utilisation", () => {
       return new Response(null, { status: 404 });
     });
     const [bureau, adherent] = await fetchGuidesInfo();
-    expect(bureau).toMatchObject({ id: "bureau", available: true, sizeBytes: 25428520, pages: 80 });
+    expect(bureau).toMatchObject({ id: "bureau", available: true, sizeBytes: 25428520, pages: 26 });
     expect(bureau.updatedAt).toBe("2026-10-13T10:00:00.000Z");
     expect(adherent).toMatchObject({ id: "adherent", available: false, sizeBytes: null });
   });
