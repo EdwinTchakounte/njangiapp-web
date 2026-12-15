@@ -37,7 +37,7 @@ export const legalFr: LegalTexts = {
   ui: {
     updated: "Dernière mise à jour : {date}",
     draftBadge: "Projet en attente de validation juridique",
-    draftText: "Ce texte est un projet : l'immatriculation de la société et la relecture par un juriste sont en cours.",
+    draftText: "Ce texte est un projet : il doit encore être relu par un juriste.",
     toc: "Sommaire",
     related: "Voir aussi",
     backToTop: "Haut de page",
@@ -472,7 +472,7 @@ export const legalEn: LegalTexts = {
   ui: {
     updated: "Last updated: {date}",
     draftBadge: "Draft pending legal review",
-    draftText: "This text is a draft: the company's registration and a review by a lawyer are under way.",
+    draftText: "This text is a draft: it still has to be reviewed by a lawyer.",
     toc: "Contents",
     related: "See also",
     backToTop: "Back to top",
