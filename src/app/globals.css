@@ -1,0 +1,404 @@
+@import "tailwindcss";
+
+/*
+ * « tap » : écrans tactiles ou étroits. Porte les cibles tactiles à 44 px au moins (WCAG 2.5.5) sans grossir
+ * l'interface à la souris sur grand écran.
+ */
+@custom-variant tap {
+  @media (pointer: coarse) {
+    @slot;
+  }
+  @media (max-width: 1023.98px) {
+    @slot;
+  }
+}
+
+/*
+ * Système de design NjangiApp v1 (design/DESIGN.md, commun au web, au mobile et aux PDF) : fond blanc, couleur qui
+ * guide sans remplir, ombres neutres et diffuses, icônes « soft » dans des bulles teintées. Les couleurs, rayons et
+ * ombres ne sont écrits qu'ici : les composants n'utilisent que ces jetons (bg-green-soft, text-teal-ink, shadow-soft…).
+ */
+@theme {
+  /* Fonds et texte */
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-subtle: #f7faf8; /* sections alternées, fond de champ, zones secondaires */
+  --color-line: #e8eeea; /* filets, bordures de carte */
+  --color-line-strong: #d5dfd8; /* bordure de champ, survol */
+  --color-ink: #15231b;
+  --color-muted: #5f6f66;
+  --color-faint: #9aa8a0;
+
+  /* Primaire vert, accent orange */
+  --color-green: #0e8a3e;
+  --color-green-bright: #16a34a; /* milieu du dégradé de marque */
+  --color-green-strong: #0a6e31; /* survol, texte vert sur blanc (AA) */
+  --color-green-soft: #eaf6ee;
+  --color-orange: #f57c00;
+  --color-orange-strong: #b85a00; /* texte orange sur blanc (AA) */
+  --color-orange-soft: #fff3e6;
+
+  /* Teintes d'état et de domaine : fond *-soft, texte et icône *-ink */
+  --color-gold-soft: #fff8e1;
+  --color-gold-ink: #8a6400;
+  --color-red-soft: #fdecec;
+  --color-red-ink: #b42318;
+  --color-blue-soft: #eaf2fd;
+  --color-blue-ink: #1f5faf;
+  --color-violet-soft: #f2eefc;
+  --color-violet-ink: #5b3fa0;
+  --color-teal-soft: #e6f6f4;
+  --color-teal-ink: #16716a;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), var(--font-inter), ui-sans-serif, sans-serif;
+
+  /* Rayons : contrôle 12, carte 20, grande carte ou feuille 24, pilule. */
+  --radius-control: 12px;
+  --radius-chip: 999px;
+  --radius-bubble: 14px;
+  --radius-card: 20px;
+  --radius-sheet: 24px;
+
+  /* Ombres neutres et diffuses (jamais de contour noir). */
+  --shadow-soft: 0 1px 2px rgba(16, 24, 20, 0.04), 0 8px 24px -12px rgba(16, 24, 20, 0.1);
+  --shadow-lift: 0 2px 4px rgba(16, 24, 20, 0.04), 0 18px 40px -18px rgba(14, 138, 62, 0.25);
+  --shadow-float: 0 4px 10px rgba(16, 24, 20, 0.05), 0 30px 60px -24px rgba(16, 24, 20, 0.22);
+  --shadow-button: 0 1px 2px rgba(16, 24, 20, 0.06), 0 8px 18px -10px rgba(14, 138, 62, 0.55);
+
+  --animate-page-in: page-in 240ms ease-out both;
+  --animate-rise: rise 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-blob: blob 22s ease-in-out infinite;
+  --animate-marquee: marquee 46s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-shimmer: shimmer 1.6s ease-in-out infinite;
+
+  @keyframes page-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: none; }
+  }
+  /* Forme organique qui se déforme et dérive très lentement (halos des héros). */
+  @keyframes blob {
+    0%, 100% { border-radius: 42% 58% 63% 37% / 41% 44% 56% 59%; transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+    33% { border-radius: 63% 37% 42% 58% / 55% 38% 62% 45%; transform: translate3d(18px, -14px, 0) rotate(8deg) scale(1.04); }
+    66% { border-radius: 38% 62% 55% 45% / 47% 61% 39% 53%; transform: translate3d(-14px, 10px, 0) rotate(-6deg) scale(0.97); }
+  }
+  /* Bandeau défilant : la liste est rendue deux fois, on fait défiler la moitié. */
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  /* Étiquette flottante du héros. */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  @keyframes shimmer {
+    0% { background-position: -400px 0; }
+    100% { background-position: 400px 0; }
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-bg);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  p, li, dd, figcaption {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--color-green) 45%, transparent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  /* Un élément de grille ne s'élargit jamais au-delà de sa piste (texte insécable sur mobile). */
+  .grid > * {
+    min-width: 0;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-green) 18%, transparent);
+  }
+}
+
+@layer components {
+  /* Petit sur-titre de section, précédé d'un trait. */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-green-strong);
+  }
+
+  .type-hero {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.4rem, 1.4rem + 3.2vw, 4.1rem);
+    line-height: 1.04;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  .type-h1 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.125rem, 1.55rem + 2.4vw, 3.375rem);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+  }
+  .type-h2 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.6rem);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .type-h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+  .type-h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.0625rem;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+  .type-lead {
+    font-size: clamp(1rem, 0.95rem + 0.3vw, 1.1875rem);
+    line-height: 1.65;
+    color: var(--color-muted);
+  }
+
+  /* Chiffres alignés : montants des tableaux et des feuilles. */
+  .num {
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings: "tnum", "lnum";
+    white-space: nowrap;
+  }
+
+  /* Dégradé de marque (avec parcimonie : bande de carte de chiffre clé, petite bande de héros). */
+  .bg-brand {
+    background-image: linear-gradient(135deg, var(--color-green) 0%, var(--color-green-bright) 55%, var(--color-orange) 140%);
+  }
+  .text-brand {
+    background-image: linear-gradient(120deg, var(--color-green-strong) 0%, var(--color-green) 60%, var(--color-orange) 130%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Halo organique flou (forme « blob ») ; couleur via bg-*. */
+  .blob {
+    position: absolute;
+    border-radius: 42% 58% 63% 37% / 41% 44% 56% 59%;
+    filter: blur(64px);
+    animation: var(--animate-blob);
+    will-change: transform;
+  }
+
+  /* Grille de points très discrète. */
+  .bg-dots {
+    background-image: radial-gradient(color-mix(in srgb, var(--color-green) 14%, transparent) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  /* Verre blanc des étiquettes flottantes. */
+  .glass {
+    background: rgba(255, 255, 255, 0.86);
+    border: 1px solid var(--color-line);
+    box-shadow: var(--shadow-float);
+    -webkit-backdrop-filter: blur(14px) saturate(1.2);
+    backdrop-filter: blur(14px) saturate(1.2);
+  }
+
+  /*
+   * Feuille « papier » : compte rendu, état financier, situation d'un adhérent. Fond blanc, filets `line`, une ligne
+   * sur deux `subtle`, filet vert sous l'en-tête ; à l'impression, la feuille seule.
+   */
+  .paper {
+    position: relative;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-sheet);
+    box-shadow: var(--shadow-soft);
+  }
+  .paper-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .paper-table th {
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .paper-table td {
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--color-line);
+    vertical-align: top;
+  }
+  .paper-table tbody tr:nth-child(even) td {
+    background: var(--color-subtle);
+  }
+  .paper-table tfoot td {
+    font-weight: 700;
+    border-bottom: 0;
+    border-top: 1.5px solid var(--color-green);
+  }
+  .paper-table .r {
+    text-align: right;
+  }
+
+  /* Tableau de données (console, listes) : en-tête discret, lignes aérées, survol doux. */
+  .data-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+  }
+  .data-table thead th {
+    text-align: left;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+    background: var(--color-subtle);
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--color-line);
+    white-space: nowrap;
+  }
+  .data-table tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--color-line);
+    vertical-align: middle;
+  }
+  .data-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .data-table tbody tr {
+    transition: background-color 150ms;
+  }
+  .data-table tbody tr:hover {
+    background: color-mix(in srgb, var(--color-green-soft) 55%, white);
+  }
+  /* Ligne de totaux (cassation, échéanciers). */
+  .data-table tfoot td {
+    padding: 14px 16px;
+    border-top: 1.5px solid var(--color-line-strong);
+    background: var(--color-subtle);
+  }
+
+  .skeleton {
+    background-color: #eef3f0;
+    background-image: linear-gradient(90deg, #eef3f0 0px, #f8fbf9 120px, #eef3f0 240px);
+    background-size: 800px 100%;
+    animation: var(--animate-shimmer);
+    border-radius: 12px;
+  }
+}
+
+/*
+ * Espaces connectés (AppShell, classe org-ui) : lisibilité pour des adultes. Texte de base 17 px, texte secondaire un
+ * peu plus foncé, badges, onglets, champs et tableaux agrandis, cibles de 48 px.
+ */
+.org-ui {
+  --color-muted: #4f5f56;
+}
+.org-ui .ui-btn { font-size: 16px; }
+.org-ui .ui-label { font-size: 15.5px; }
+.org-ui .ui-hint { font-size: 14.5px; }
+.org-ui .ui-input { font-size: 16.5px; min-height: 3.25rem; }
+.org-ui .ui-tab { font-size: 15.5px; min-height: 2.875rem; padding-inline: 1.1rem; }
+.org-ui .ui-badge { font-size: 13.5px; padding: 0.22rem 0.7rem; }
+.org-ui .ui-alert { font-size: 15.5px; }
+.org-ui .ui-stat-label { font-size: 14px; }
+/* Chiffres clés : 19 px sur téléphone (deux cartes côte à côte), 27 px au-delà ; un montant long passe à la ligne
+   plutôt que d'être coupé. */
+.org-ui .ui-stat-value { font-size: 19px; white-space: normal; overflow-wrap: normal; word-break: normal; }
+@media (min-width: 640px) {
+  .org-ui .ui-stat-value { font-size: 27px; }
+}
+.org-ui .ui-stat-hint { font-size: 14.5px; }
+.org-ui .data-table { font-size: 16px; }
+.org-ui .data-table thead th { font-size: 12.5px; letter-spacing: 0.06em; padding: 13px 18px; }
+.org-ui .data-table tbody td { padding: 15px 18px; }
+.org-ui .paper-table { font-size: 15px; }
+.org-ui .paper-table th { font-size: 12px; }
+
+/* Vitrine : boutons en pilule. */
+.site-shell .btn {
+  border-radius: 9999px;
+}
+
+/* Apparition au défilement : masqué seulement quand JavaScript est actif (classe « js » posée au chargement). */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 650ms cubic-bezier(0.2, 0.7, 0.2, 1), transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+html.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: var(--color-line-strong) transparent; }
+.scrollbar-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: var(--color-line-strong); border-radius: 99px; }
+
+@media print {
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  .paper { box-shadow: none; border: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  html.js .reveal { opacity: 1; transform: none; }
+  .blob { animation: none; }
+}

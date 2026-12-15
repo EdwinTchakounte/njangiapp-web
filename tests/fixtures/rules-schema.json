@@ -1,0 +1,319 @@
+{
+ "_source": "Généré depuis njangi-backend (app/modules/rules/schema.py, app/modules/tontines/schema.py) : toutes les clés de réglages et les valeurs d'énumération. À régénérer quand le schéma change.",
+ "keys": [
+  "aid",
+  "allocation_order",
+  "allow_partial",
+  "allow_prepayment",
+  "auction",
+  "auction_increment",
+  "auction_min_bid",
+  "auction_proceeds",
+  "auto_enroll",
+  "bank_slip_required",
+  "beneficiaries_per_session",
+  "calendar",
+  "cap",
+  "code",
+  "contributions",
+  "default_after_grace",
+  "disbursement_approvals",
+  "disbursement_cap_without_vote",
+  "early_discount_bp_per_remaining_turn",
+  "enabled",
+  "entry_fee",
+  "events",
+  "excused_absence",
+  "exempt_beneficiary",
+  "forbid_incompatible",
+  "frequency",
+  "fund_code",
+  "grace_hours",
+  "guarantor",
+  "guarantor_above_savings",
+  "guarantor_must_not_have_eaten",
+  "guarantor_required_for_early_lot",
+  "half_names",
+  "half_shares",
+  "holiday_policy",
+  "increment",
+  "interest_mode",
+  "interim",
+  "kind",
+  "label_en",
+  "label_fr",
+  "late_after",
+  "late_arrival",
+  "levy_days",
+  "levy_due",
+  "levy_per_member",
+  "loans",
+  "location_mode",
+  "lot_mode",
+  "mandate_months",
+  "max_months",
+  "max_savings_multiple",
+  "member_seniority_sessions",
+  "membership",
+  "min_bid",
+  "month_day",
+  "monthly_rate_bp",
+  "order",
+  "penalties",
+  "prepayment_channels",
+  "prepayment_proof_required",
+  "probation_sessions",
+  "proceeds",
+  "quorum_percent",
+  "remainder_policy",
+  "roles",
+  "sessions_per_cycle",
+  "solidarity",
+  "start_time",
+  "substitute_approvers",
+  "tontine",
+  "treasury",
+  "unexcused_absence",
+  "unpaid_at_close",
+  "value",
+  "waiver_requires_reason",
+  "week_of_month",
+  "weekday"
+ ],
+ "values": [
+  "actual",
+  "advance",
+  "always",
+  "at_maturity",
+  "auction",
+  "auditor",
+  "bank",
+  "before_half",
+  "beneficiaries_pool",
+  "biweekly",
+  "bureau_choice",
+  "carry_over",
+  "cash",
+  "censor",
+  "draw_each_session",
+  "entry_fee",
+  "fixed",
+  "host_rotation",
+  "in_days",
+  "initial_draw",
+  "interest_fund",
+  "keep",
+  "levies",
+  "loans",
+  "mandatory_funds",
+  "monthly_date",
+  "monthly_weekday",
+  "mtn_momo",
+  "next_session",
+  "none",
+  "orange_money",
+  "per_installment",
+  "percent",
+  "postpone",
+  "president",
+  "redistributed",
+  "registration",
+  "sanctions",
+  "savings",
+  "secretary",
+  "tara_money",
+  "theoretical",
+  "to_fund",
+  "tontine",
+  "treasurer",
+  "upfront",
+  "vice_president",
+  "weekly"
+ ],
+ "rules_defaults": {
+  "calendar": {
+   "frequency": "weekly",
+   "weekday": 6,
+   "month_day": null,
+   "week_of_month": null,
+   "start_time": "15:00:00",
+   "late_after": "15:30:00",
+   "sessions_per_cycle": 52,
+   "holiday_policy": "keep",
+   "location_mode": "fixed"
+  },
+  "membership": {
+   "entry_fee": 0,
+   "probation_sessions": 0,
+   "guarantor_required_for_early_lot": false
+  },
+  "contributions": {
+   "allow_partial": true,
+   "allow_prepayment": true,
+   "prepayment_channels": [
+    "tara_money",
+    "mtn_momo",
+    "orange_money",
+    "bank",
+    "cash"
+   ],
+   "prepayment_proof_required": true,
+   "allocation_order": [
+    "sanctions",
+    "entry_fee",
+    "levies",
+    "loans",
+    "mandatory_funds",
+    "tontine",
+    "savings"
+   ]
+  },
+  "tontine": {
+   "enabled": true,
+   "half_shares": false,
+   "beneficiaries_per_session": 1,
+   "order": "initial_draw",
+   "lot_mode": "actual",
+   "auction_proceeds": "interest_fund",
+   "auction_min_bid": 0,
+   "auction_increment": 500,
+   "early_discount_bp_per_remaining_turn": 0,
+   "guarantor": "none",
+   "guarantor_must_not_have_eaten": true,
+   "remainder_policy": "auction"
+  },
+  "loans": {
+   "enabled": false,
+   "monthly_rate_bp": 500,
+   "interest_mode": "upfront",
+   "max_savings_multiple": 2,
+   "max_months": 3,
+   "guarantor_above_savings": true
+  },
+  "penalties": {
+   "late_arrival": {
+    "enabled": true,
+    "kind": "fixed",
+    "value": 500,
+    "cap": null
+   },
+   "unexcused_absence": {
+    "enabled": true,
+    "kind": "fixed",
+    "value": 1000,
+    "cap": null
+   },
+   "excused_absence": {
+    "enabled": false,
+    "kind": "fixed",
+    "value": 0,
+    "cap": null
+   },
+   "unpaid_at_close": {
+    "enabled": true,
+    "kind": "percent",
+    "value": 1000,
+    "cap": null
+   },
+   "default_after_grace": {
+    "enabled": true,
+    "kind": "percent",
+    "value": 5000,
+    "cap": null
+   },
+   "grace_hours": 48,
+   "waiver_requires_reason": true
+  },
+  "treasury": {
+   "disbursement_approvals": 2,
+   "disbursement_cap_without_vote": 100000,
+   "bank_slip_required": true,
+   "quorum_percent": 50,
+   "substitute_approvers": [
+    "censor"
+   ]
+  },
+  "roles": {
+   "forbid_incompatible": true,
+   "interim": {
+    "president": "vice_president",
+    "secretary": "censor"
+   },
+   "mandate_months": 24
+  },
+  "solidarity": {
+   "events": [
+    {
+     "code": "deces_membre",
+     "label_fr": "Décès d'un membre",
+     "label_en": "Death of a member",
+     "aid": 200000,
+     "levy_per_member": 5000
+    },
+    {
+     "code": "deces_conjoint",
+     "label_fr": "Décès du conjoint",
+     "label_en": "Death of a spouse",
+     "aid": 150000,
+     "levy_per_member": 3000
+    },
+    {
+     "code": "deces_parent",
+     "label_fr": "Décès d'un père ou d'une mère",
+     "label_en": "Death of a parent",
+     "aid": 100000,
+     "levy_per_member": 2000
+    },
+    {
+     "code": "deces_enfant",
+     "label_fr": "Décès d'un enfant",
+     "label_en": "Death of a child",
+     "aid": 100000,
+     "levy_per_member": 2000
+    },
+    {
+     "code": "naissance",
+     "label_fr": "Naissance",
+     "label_en": "Birth",
+     "aid": 25000,
+     "levy_per_member": 0
+    },
+    {
+     "code": "mariage",
+     "label_fr": "Mariage",
+     "label_en": "Wedding",
+     "aid": 50000,
+     "levy_per_member": 0
+    },
+    {
+     "code": "maladie",
+     "label_fr": "Hospitalisation",
+     "label_en": "Hospitalisation",
+     "aid": 30000,
+     "levy_per_member": 0
+    }
+   ],
+   "fund_code": "secours",
+   "levy_due": "next_session",
+   "levy_days": 14,
+   "member_seniority_sessions": 0,
+   "exempt_beneficiary": true
+  }
+ },
+ "tontine_defaults": {
+  "order": "initial_draw",
+  "beneficiaries_per_session": 1,
+  "lot_mode": "actual",
+  "auction": {
+   "enabled": false,
+   "min_bid": 0,
+   "increment": 500,
+   "proceeds": "interest_fund"
+  },
+  "early_discount_bp_per_remaining_turn": 0,
+  "guarantor": "none",
+  "guarantor_must_not_have_eaten": true,
+  "half_names": false,
+  "auto_enroll": false
+ }
+}
