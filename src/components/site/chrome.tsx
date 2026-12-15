@@ -67,7 +67,7 @@ export function SiteHeader() {
       document.body.style.overflow = "";
     };
   }, [open]);
-  const linkCls = "whitespace-nowrap rounded-full px-3 py-2 text-[14px] font-semibold text-muted transition hover:bg-green-soft hover:text-green-strong";
+  const linkCls = "whitespace-nowrap rounded-full px-2 py-2 min-[1360px]:px-3 text-[14px] font-semibold text-muted transition hover:bg-green-soft hover:text-green-strong";
   return (
     <header className="fixed inset-x-0 top-0 z-40 px-2 pt-2 sm:px-4 sm:pt-3">
       <div
