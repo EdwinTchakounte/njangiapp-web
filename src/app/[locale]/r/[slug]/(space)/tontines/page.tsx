@@ -28,6 +28,7 @@ export default function TontinesPage() {
   return (
     <>
       <PageTitle
+        photo="marche"
         title={b.title}
         lead={b.lead}
         actions={

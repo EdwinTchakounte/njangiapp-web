@@ -79,6 +79,7 @@ export default function SessionsPage() {
   return (
     <>
       <PageTitle
+        photo="groupe"
         title={t.sessions.title}
         lead={t.sessions.lead}
         actions={

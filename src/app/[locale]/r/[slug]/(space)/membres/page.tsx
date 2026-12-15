@@ -151,6 +151,7 @@ export default function MembersPage() {
   return (
     <>
       <PageTitle
+        photo="groupe"
         title={t.members.title}
         lead={t.members.lead}
         actions={

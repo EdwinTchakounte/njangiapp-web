@@ -9,6 +9,7 @@ import { useSession } from "@/lib/session";
 import { cx } from "@/lib/cx";
 import { LangSwitch } from "@/components/shell/lang-switch";
 import { fmt } from "@/i18n";
+import { SITE_URL } from "@/lib/config";
 import { ANNEE_COPYRIGHT, IDENTITE, LEGAL_ORDER, PRODUIT, legalHref, legalLabel } from "@/lib/identite";
 import { BRAND, Logo } from "@/components/ui/logo";
 import { IconBubble } from "@/components/ui/icon-bubble";
@@ -156,16 +157,16 @@ export function CtaBand() {
   );
 }
 
-/** Liens juridiques du pied de page : Mentions légales · Conditions d'utilisation et de vente · Confidentialité. */
+/** Liens juridiques du pied de page, toujours vers le site principal (absents des sous-domaines de réunion) : Mentions légales · Conditions d'utilisation et de vente · Confidentialité. */
 export function LegalLinks({ className, linkClassName }: { className?: string; linkClassName?: string }) {
   const { locale } = useI18n();
   return (
     <ul className={cx("flex flex-wrap items-center gap-x-1 gap-y-0", className)}>
       {LEGAL_ORDER.map((k, i) => (
         <li key={k} className="flex items-center gap-x-1">
-          <Link href={legalHref(k, locale)} className={cx("inline-flex min-h-11 items-center underline-offset-4 hover:underline", linkClassName)}>
+          <a href={`${SITE_URL}${legalHref(k, locale)}`} className={cx("inline-flex min-h-11 items-center underline-offset-4 hover:underline", linkClassName)}>
             {legalLabel(k, locale)}
-          </Link>
+          </a>
           {i < LEGAL_ORDER.length - 1 && <span aria-hidden="true">·</span>}
         </li>
       ))}

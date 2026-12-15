@@ -38,6 +38,7 @@ export default function FundsPage() {
   return (
     <>
       <PageTitle
+        photo="marche"
         title={t.funds.title}
         lead={t.treasury.ledgerLead}
         actions={

@@ -5,6 +5,7 @@ import { BadgeCheck, Coins, Gavel, Receipt, type LucideIcon } from "lucide-react
 import { cx } from "@/lib/cx";
 import { IconBubble } from "@/components/ui/icon-bubble";
 import { Logo } from "@/components/ui/logo";
+import { Photo } from "@/components/ui/photo";
 import type { Tone } from "@/components/ui/tone";
 import { LangSwitch } from "./lang-switch";
 import { useI18n } from "@/i18n/provider";
@@ -21,7 +22,7 @@ const PROMISE_ICONS: LucideIcon[] = [Receipt, Coins, Gavel, BadgeCheck];
 
 /**
  * Mise en page des pages courtes (connexion, invitation, mot de passe) : sur grand écran, un panneau de marque clair à
- * gauche (logo complet, promesse, engagements en bulles d'icônes) et le formulaire à droite ; sur mobile, le logo
+ * gauche (photo d'une réunion, logo, promesse, engagements en bulles d'icônes) et le formulaire à droite ; sur mobile, le logo
  * complet puis le formulaire. `siteHeader` : en-tête de la vitrine (faux sur l'espace d'une réunion, où une barre
  * réduite logo et langue le remplace).
  */
@@ -46,8 +47,13 @@ export function NarrowPage({ children, siteHeader = true }: { children: ReactNod
         <aside className="relative hidden overflow-hidden rounded-[32px] border border-line bg-[linear-gradient(160deg,var(--color-green-soft)_0%,#fff_55%,var(--color-orange-soft)_130%)] p-10 shadow-soft lg:flex lg:flex-col lg:justify-between">
           <span className="bg-brand absolute inset-x-0 top-0 h-1.5" aria-hidden="true" />
           <div className="relative">
-            <Logo variant="full" size={176} name={t.brand.name} priority />
-            <p className="mt-8 font-display text-[32px] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink">
+            <Photo name="groupe" priority sizes="640px" className="-mx-10 -mt-10 h-[270px]">
+              <span className="absolute inset-x-0 bottom-0 h-20 bg-[linear-gradient(180deg,transparent,var(--color-green-soft))]" aria-hidden="true" />
+            </Photo>
+            <div className="relative -mt-16 flex size-[124px] items-center justify-center rounded-full border border-line bg-white shadow-lift">
+              <Logo variant="full" size={86} name={t.brand.name} priority />
+            </div>
+            <p className="mt-6 font-display text-[32px] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink">
               {t.site.hero.title1} <span className="text-green">{t.site.hero.title2}</span>
             </p>
           </div>

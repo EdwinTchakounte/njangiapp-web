@@ -57,6 +57,7 @@ const fr = {
     heroTitle: "La réunion, sans le cahier.",
     heroLead:
       "Cotisations, tontines, épargne, pénalités et preuves de versement : NjangiApp tient les comptes de votre réunion en temps réel, même hors ligne sur le téléphone du trésorier.",
+    photos: { title: "Crédits photo", lead: "Photos issues de Wikimedia Commons, recadrées. Les personnes représentées ne sont pas liées à NjangiApp." },
     hero: {
       eyebrow: "Tontines, associations, réunions familiales",
       title1: "Les cahiers de votre réunion,",

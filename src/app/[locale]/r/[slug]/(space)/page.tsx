@@ -73,7 +73,7 @@ export default function OrgDashboard() {
 
   return (
     <>
-      <PageTitle title={fmt(t.dash.hello, { name: first })} lead={t.dash.lead} actions={primary} />
+      <PageTitle title={fmt(t.dash.hello, { name: first })} lead={t.dash.lead} actions={primary} photo="groupe" />
       <ApprovalCapacityBanner capacity={d?.approval_capacity ?? ctx.approval_capacity} />
       {error && !d ? <Alert tone="error">{errorText(error)}</Alert> : null}
       {stale && (

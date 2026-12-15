@@ -13,6 +13,7 @@ import { IDENTITE } from "@/lib/identite";
 import { PaperFigures, PaperSheet, PaperTable } from "@/components/paper/paper";
 import { IconBubble } from "@/components/ui/icon-bubble";
 import { Logo } from "@/components/ui/logo";
+import { Photo } from "@/components/ui/photo";
 import type { Tone } from "@/components/ui/tone";
 import { Plans } from "@/components/plans";
 import { Aura, Brush, Kicker, Section, SectionHead, Steps } from "./decor";
@@ -34,7 +35,7 @@ function FloatChip({ icon, tone, title, value, className, delay = "0s" }: { icon
 
 /**
  * Héros : fond blanc à halos doux (vert et orange), titre avec un mot en vert, bouton principal vert et bouton
- * secondaire blanc ; à droite, le logo complet sur un disque blanc entouré d'étiquettes flottantes.
+ * secondaire blanc ; à droite, la photo d'une réunion, le logo en médaillon et des étiquettes flottantes.
  */
 function Hero() {
   const { locale, t } = useI18n();
@@ -47,7 +48,7 @@ function Hero() {
         <div className="blob -left-40 top-10 h-[460px] w-[520px] bg-green-soft" />
         <div className="blob -right-32 top-24 h-[480px] w-[540px] bg-orange-soft [animation-delay:-9s]" />
       </div>
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-14 pt-28 sm:px-6 sm:pt-36 lg:min-h-[min(100svh,800px)] lg:grid-cols-[1.08fr_1fr] lg:gap-8 lg:pb-20">
+      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-14 pt-28 sm:px-6 sm:pt-36 lg:min-h-[min(100svh,800px)] lg:grid-cols-[1.3fr_1fr] lg:gap-12 lg:pb-20">
         <div className="text-center lg:text-left">
           <p className="inline-flex items-center gap-2 rounded-full border border-green/15 bg-white/80 py-1.5 pl-1.5 pr-4 text-[12.5px] font-semibold text-green-strong shadow-soft animate-rise">
             <IconBubble icon={Sparkles} size="xs" round />
@@ -76,14 +77,15 @@ function Hero() {
             <ShieldCheck className="size-4 shrink-0 text-green" strokeWidth={1.75} aria-hidden="true" /> {h.note}
           </p>
         </div>
-        <div className="relative mx-auto w-full max-w-[460px] animate-rise [animation-delay:120ms]">
-          <div className="relative mx-auto aspect-square w-[82%] rounded-full border border-line bg-white shadow-lift">
-            <div className="absolute inset-[7%] rounded-full bg-[radial-gradient(circle_at_50%_40%,var(--color-green-soft),#fff_70%)]" aria-hidden="true" />
-            <Logo variant="full" size={260} priority name={t.brand.name} className="absolute left-1/2 top-1/2 w-[64%] -translate-x-1/2 -translate-y-[52%]" />
+        <div className="relative mx-auto w-full max-w-[540px] pb-10 animate-rise [animation-delay:120ms]">
+          <div className="absolute -right-3 top-5 -z-10 h-[86%] w-[94%] rotate-[4deg] rounded-[40px] bg-[linear-gradient(140deg,var(--color-orange)_0%,var(--color-green)_100%)] opacity-90" aria-hidden="true" />
+          <Photo name="groupe" priority sizes="(min-width: 1024px) 540px, 92vw" className="aspect-[6/5] rounded-[36px] border-[6px] border-white shadow-lift" />
+          <div className="absolute -bottom-1 right-[7%] flex size-[132px] items-center justify-center rounded-full border border-line bg-white shadow-lift sm:size-[152px]">
+            <Logo variant="full" size={104} priority name={t.brand.name} />
           </div>
-          <FloatChip icon={HandCoins} tone="green" title={t.site.heroCard.title} value={formatAmount(5000, locale, { sign: true })} className="-left-1 top-[8%] sm:-left-6" />
-          <FloatChip icon={CalendarCheck} tone="orange" title={a.phoneNext} value={a.phoneDate} className="-right-1 top-[46%] sm:-right-8" delay="-2.5s" />
-          <FloatChip icon={WifiOff} tone="blue" title={a.phoneOffline.split("·")[0].trim()} value={(a.phoneOffline.split("·")[1] ?? "").trim()} className="bottom-[2%] left-[4%]" delay="-4.5s" />
+          <FloatChip icon={HandCoins} tone="green" title={t.site.heroCard.title} value={formatAmount(5000, locale, { sign: true })} className="-left-1 -top-6 sm:-left-5" />
+          <FloatChip icon={CalendarCheck} tone="orange" title={a.phoneNext} value={a.phoneDate} className="-right-1 -top-7 hidden sm:-right-5 sm:flex" delay="-2.5s" />
+          <FloatChip icon={WifiOff} tone="blue" title={a.phoneOffline.split("·")[0].trim()} value={(a.phoneOffline.split("·")[1] ?? "").trim()} className="bottom-[1%] left-[14%] hidden sm:flex" delay="-4.5s" />
         </div>
       </div>
     </section>
@@ -238,6 +240,7 @@ function Bamileke() {
   return (
     <Section id="bamileke" labelledBy="bami-titre" className="pt-0 sm:pt-0">
       <SectionHead n="03" id="bami-titre" kicker={s.bamiEyebrow} title={s.bamiTitle} lead={s.bamiLead} />
+      <Photo name="clan" sizes="(min-width: 1152px) 1104px, 96vw" className="reveal mb-5 aspect-[4/3] rounded-sheet shadow-soft sm:aspect-[21/8]" />
       <div className="grid gap-5 lg:grid-cols-[1.25fr_1fr]">
         <ul className="reveal grid gap-x-6 gap-y-3.5 rounded-sheet border border-line bg-white p-6 shadow-soft sm:grid-cols-2 sm:p-8">
           {s.bamiPractices.map((p) => (
@@ -395,6 +398,7 @@ function Contact() {
   return (
     <Section id="contact" labelledBy="contact-titre" className="pt-0 sm:pt-0">
       <div className="reveal grid gap-8 overflow-hidden rounded-[28px] border border-line bg-white p-7 shadow-soft sm:p-12 md:grid-cols-[1.3fr_1fr] md:items-center">
+        <Photo name="marche" decorative sizes="(min-width: 1152px) 1104px, 96vw" className="-mx-7 -mt-7 h-44 sm:-mx-12 sm:-mt-12 sm:h-60 md:col-span-2" />
         <div>
           <Kicker n="08">{s.contactEyebrow}</Kicker>
           <h2 id="contact-titre" className="type-h2 mt-6 text-ink">
@@ -436,6 +440,10 @@ export function HomeView() {
       <Promises />
       <Section id="fonctionnement" labelledBy="how-titre">
         <SectionHead n="01" id="how-titre" kicker={s.howEyebrow} title={s.howTitle} lead={s.howLead} />
+        <div className="reveal mb-4 grid gap-4 md:grid-cols-[1.25fr_1fr]">
+          <Photo name="vendeuses" className="aspect-[16/9] rounded-sheet shadow-soft md:aspect-auto md:h-[300px]" />
+          <Photo name="marche" className="hidden rounded-sheet shadow-soft md:block md:h-[300px]" />
+        </div>
         <Steps items={s.steps} />
       </Section>
       <Section id="fonctionnalites" labelledBy="modules-titre" className="pt-0 sm:pt-0">

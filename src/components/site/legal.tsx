@@ -15,6 +15,7 @@ import { IDENTITE, LEGAL_DRAFT, LEGAL_ORDER, LEGAL_UPDATED, legalHref, type Lega
 import { cx } from "@/lib/cx";
 import { SitePage } from "./chrome";
 import { PageHero } from "./decor";
+import { PhotoCredits } from "@/components/ui/photo";
 
 const ICONS = { terms: Scale, privacy: ShieldCheck, notice: FileText } as const;
 
@@ -187,6 +188,7 @@ export function LegalView({ kind }: { kind: LegalKind }) {
           </nav>
           <article className="min-w-0 max-w-3xl">
             <LegalBody doc={doc} />
+            {kind === "notice" && <PhotoCredits />}
             <div className="mt-14 border-t border-line pt-8">
               <p className="text-sm font-semibold text-ink">{L.ui.related}</p>
               <div className="mt-3 flex flex-col gap-3 sm:flex-row">

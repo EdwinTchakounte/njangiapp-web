@@ -35,7 +35,7 @@ export class ApiError extends Error {
 export const NETWORK_ERROR = "network_error";
 
 /**
- * Lit une réponse en erreur. Accepte aussi l'ancien format {detail: {code, message}}, au cas où une
+ * Lit une réponse en erreur. Accepte aussi l'ancien format {detail: {code, message}} (ZAYRA DRIVE), au cas où une
  * route le renverrait encore, et retombe sur `http_<statut>` si le corps est illisible.
  */
 export async function parseProblem(response: Response): Promise<ApiError> {

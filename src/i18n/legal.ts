@@ -1,6 +1,6 @@
 /**
  * Textes des pages juridiques de NjangiApp : mentions légales, conditions d'utilisation et de vente, politique de
- * confidentialité. Projet de textes, adapté à NjangiApp (clauses propres § 3.1).
+ * confidentialité. Socle commun ZG-JUR-010 v0.1 (projet soumis au juriste), adapté à NjangiApp (clauses propres § 3.1).
  *
  * Le français et l'anglais disent la même chose, section par section (vérifié par tests/unit/legal.test.ts, qui refuse
  * aussi tout texte entre crochets et tout « TODO »). Aucun montant n'est écrit ici : les prix sont sur la page des offres.
@@ -457,7 +457,6 @@ export const legalFr: LegalTexts = {
         body: [
           {
             list: [
-              "Vidéo de la page d'accueil : Christian Bardot et Murisiku Amure, Pexels (licence Pexels).",
               "Polices de caractères : Inter et Montserrat, licence SIL Open Font License 1.1.",
               "Icônes du site : Lucide, licence ISC.",
             ],
@@ -891,7 +890,6 @@ export const legalEn: LegalTexts = {
         body: [
           {
             list: [
-              "Home page video: Christian Bardot and Murisiku Amure, Pexels (Pexels licence).",
               "Typefaces: Inter and Montserrat, SIL Open Font License 1.1.",
               "Website icons: Lucide, ISC licence.",
             ],

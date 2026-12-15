@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 
 /**
- * Apparition au défilement des éléments .reveal sous le conteneur, y compris ceux ajoutés après le premier rendu.
+ * Apparition au défilement des éléments .reveal sous le conteneur, y compris ceux ajoutés après le premier rendu (repris des vitrines ZAYRA DRIVE et AGRO).
  * La classe « js » est posée sur <html> au chargement : sans JavaScript, tout reste visible.
  */
 export function useReveal<T extends HTMLElement>() {

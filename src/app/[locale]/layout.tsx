@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Montserrat } from "next/font/google";
+import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/i18n";
 import { I18nProvider } from "@/i18n/provider";
@@ -8,8 +8,26 @@ import { isLocale, LOCALES } from "@/lib/routing";
 import { SessionProvider } from "@/lib/session";
 import "../globals.css";
 
-const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
-const montserrat = Montserrat({ variable: "--font-montserrat", subsets: ["latin"], weight: ["600", "700", "800"], display: "swap" });
+// Polices embarquées (src/fonts, sous-ensemble latin, licence OFL) : aucune dépendance au réseau à la construction.
+const inter = localFont({
+  variable: "--font-inter",
+  display: "swap",
+  src: [
+    { path: "../../fonts/Inter-Regular.woff2", weight: "400" },
+    { path: "../../fonts/Inter-Medium.woff2", weight: "500" },
+    { path: "../../fonts/Inter-SemiBold.woff2", weight: "600" },
+    { path: "../../fonts/Inter-Bold.woff2", weight: "700" },
+  ],
+});
+const montserrat = localFont({
+  variable: "--font-montserrat",
+  display: "swap",
+  src: [
+    { path: "../../fonts/Montserrat-SemiBold.woff2", weight: "600" },
+    { path: "../../fonts/Montserrat-Bold.woff2", weight: "700" },
+    { path: "../../fonts/Montserrat-ExtraBold.woff2", weight: "800" },
+  ],
+});
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));

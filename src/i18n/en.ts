@@ -58,6 +58,7 @@ const en: Dict = {
     heroTitle: "Your meeting, without the notebook.",
     heroLead:
       "Contributions, rotating savings, penalties and payment proofs: NjangiApp keeps your association's accounts in real time, even offline on the treasurer's phone.",
+    photos: { title: "Photo credits", lead: "Photos from Wikimedia Commons, cropped. The people shown are not affiliated with NjangiApp." },
     hero: {
       eyebrow: "Rotating savings, associations, family meetings",
       title1: "Your association's books,",

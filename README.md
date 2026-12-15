@@ -20,6 +20,10 @@ la connexion et le tableau de bord ont besoin de l'API.
 
 **Technologies** : Next.js 16 (App Router), React 19, TypeScript strict, Tailwind CSS 4, Vitest.
 
+## En ligne
+
+Le site est en service à l'adresse <https://njangiapp.horus-lab.com>.
+
 ## Pages
 
 | Adresse | Contenu |
@@ -88,3 +92,15 @@ NEXT_PUBLIC_MEDIA_URL=https://media.njangiapp.horus-lab.com NEXT_PUBLIC_ROOT_DOM
 `Dockerfile` : arguments de construction `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_MEDIA_URL`,
 `NEXT_PUBLIC_ROOT_DOMAIN`. Tous sont obligatoires : la compilation de production échoue s'il en manque un.
 `Dockerfile.prebuilt` reprend une compilation faite sur le poste.
+
+## Crédits des photos
+
+Les photos de `public/photos/` viennent de Wikimedia Commons. Elles ont été recadrées et redimensionnées ;
+le registre `src/lib/photos.ts` porte leurs crédits, aussi affichés dans les mentions légales du site.
+
+| Fichier | Titre | Auteur | Licence |
+|---|---|---|---|
+| `groupe.jpg` | [August Meeting](https://commons.wikimedia.org/wiki/File:August_Meeting.jpg) | Beendy234 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `marche.jpg` | [Cameroon - Foumban market](https://commons.wikimedia.org/wiki/File:Cameroon_-_Foumban_market.jpg) | Elin | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `vendeuses.jpg` | [Avocados Sellers in Mbouda - Cameroon](https://commons.wikimedia.org/wiki/File:Avocados_Sellers_in_Mbouda_-_Cameroon.jpg) | Bediong | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `clan.jpg` | [Clan d'âge](https://commons.wikimedia.org/wiki/File:Clan_d%27%C3%A2ge.jpg) | Prosper Pérez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |

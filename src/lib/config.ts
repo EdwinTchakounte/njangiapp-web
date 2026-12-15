@@ -1,5 +1,5 @@
 /**
- * Adresses publiques du site, source unique.
+ * Adresses publiques du site, source unique (même principe que ZAYRA DRIVE).
  *
  * Les variables NEXT_PUBLIC_* sont intégrées au moment de `next build` : elles doivent être définies AVANT la
  * compilation (arguments de construction Docker, ou `export` avant `pnpm build`). En développement et pendant les

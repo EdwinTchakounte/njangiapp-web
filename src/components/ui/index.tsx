@@ -15,4 +15,5 @@ export { Tabs } from "./tabs";
 export { Modal } from "./modal";
 export { Logo, BRAND } from "./logo";
 export { PageTitle } from "./page-title";
+export { Photo, PhotoCredits } from "./photo";
 export { ActionRow, DateTile, MoreLink, Skeleton } from "./links";

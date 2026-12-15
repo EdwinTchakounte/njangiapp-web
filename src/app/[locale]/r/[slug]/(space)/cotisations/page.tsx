@@ -296,7 +296,7 @@ function ContributionsInner() {
   const tab: Tab = (visible.find((x) => x.id === asked)?.id ?? visible[0]?.id ?? "tontine") as Tab;
   return (
     <>
-      <PageTitle title={t.contrib.title} lead={t.contrib.lead} />
+      <PageTitle title={t.contrib.title} lead={t.contrib.lead} photo="vendeuses" />
       <div className="space-y-6">
         <Tabs<Tab> label={t.contrib.title} value={tab} onChange={(id) => router.replace(`?onglet=${id}`, { scroll: false })} tabs={visible.map(({ id, label }) => ({ id, label }))} />
         {tab === "queue" && <PaymentsList statuses={["PENDING"]} />}

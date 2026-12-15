@@ -1,6 +1,6 @@
 /**
- * Bloc d'identité de la vitrine. Les champs encore inconnus (RCCM, NIU) valent null et ne sont jamais affichés.
- * Dans ce dépôt public, les téléphones et l'e-mail sont des valeurs d'exemple : à remplacer avant une mise en ligne.
+ * Bloc d'identité commun des vitrines (copie de zayra-baobab/packages/vitrines/socle/identite.json, ZT-VIT-002 règle C3
+ * et ZG-JUR-010 § 1 et 2). Les champs encore inconnus (RCCM, NIU) valent null et ne sont jamais affichés.
  */
 import type { Locale } from "@/lib/routing";
 

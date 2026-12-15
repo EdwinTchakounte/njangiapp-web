@@ -28,6 +28,7 @@ export default function MySpacePage() {
   return (
     <>
       <PageTitle
+        photo="vendeuses"
         title={t.mySpace.title}
         lead={t.mySpace.lead}
         actions={

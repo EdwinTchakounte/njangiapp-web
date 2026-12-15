@@ -5,13 +5,15 @@ import type { LucideIcon } from "lucide-react";
 import { ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { useShellChrome, type Crumb } from "@/components/shell/app-shell";
+import type { PhotoKey } from "@/lib/photos";
 import { IconBubble } from "./icon-bubble";
+import { Photo } from "./photo";
 import type { Tone } from "./tone";
 
 /**
  * En-tête de page. Dans la coquille des espaces connectés (AppShell) : fil d'Ariane (espace › rubrique › `crumbs`),
  * bulle d'icône de la rubrique (reprise de la navigation, ou `icon`), titre, texte d'introduction et actions à droite.
- * Ailleurs (pages publiques), un simple titre précédé d'un sur-titre facultatif.
+ * `photo` pose l'en-tête sur un bandeau illustré. Ailleurs (pages publiques), un simple titre précédé d'un sur-titre facultatif.
  */
 export function PageTitle({
   title,
@@ -21,6 +23,7 @@ export function PageTitle({
   crumbs,
   icon,
   tone,
+  photo,
 }: {
   title: string;
   lead?: ReactNode;
@@ -30,6 +33,8 @@ export function PageTitle({
   crumbs?: Crumb[];
   icon?: LucideIcon;
   tone?: Tone;
+  /** Photo du bandeau (pages principales de l'espace réunion). */
+  photo?: PhotoKey;
 }) {
   const { base, inShell, section } = useShellChrome();
   if (inShell) {
@@ -57,8 +62,19 @@ export function PageTitle({
             </ol>
           </nav>
         )}
-        <div className="flex flex-col gap-5 xl:flex-row xl:items-end xl:justify-between">
-          <div className="flex min-w-0 items-start gap-4 xl:max-w-[64%]">
+        <div
+          className={
+            photo
+              ? "relative isolate flex flex-col gap-5 overflow-hidden rounded-sheet border border-line bg-white p-5 pt-40 shadow-soft sm:p-7 sm:pr-[44%] md:min-h-[190px] md:justify-center"
+              : "flex flex-col gap-5 xl:flex-row xl:items-end xl:justify-between"
+          }
+        >
+          {photo && (
+            <Photo name={photo} decorative priority sizes="(min-width: 640px) 560px, 96vw" className="!absolute inset-x-0 top-0 -z-10 h-36 sm:inset-y-0 sm:left-auto sm:h-auto sm:w-[46%]">
+              <span className="absolute inset-0 hidden bg-[linear-gradient(90deg,#fff_0%,rgba(255,255,255,0.55)_16%,transparent_42%)] sm:block" aria-hidden />
+            </Photo>
+          )}
+          <div className={photo ? "flex min-w-0 items-start gap-4" : "flex min-w-0 items-start gap-4 xl:max-w-[64%]"}>
             {Icon && <IconBubble icon={Icon} tone={tone ?? section?.tone ?? "green"} size="lg" className="hidden sm:inline-flex" />}
             <div className="min-w-0">
               <h1 className="font-display text-[28px] font-extrabold leading-[1.15] tracking-[-0.025em] text-ink sm:text-[32px]">{title}</h1>
