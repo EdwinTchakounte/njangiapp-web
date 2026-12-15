@@ -58,7 +58,7 @@ export const BRAND_MEDIA_URL = (process.env.NEXT_PUBLIC_MEDIA_URL?.trim() || "ht
 
 /** Application Android publiée (scripts de njangi-deploy : publish-apk.sh) et sa version affichée. */
 export const APK_URL = `${MEDIA_URL}/nkap-media/public/apk/njangiapp.apk`;
-export const APP_VERSION = process.env.NEXT_PUBLIC_APP_VERSION?.trim() || "0.2.4";
+export const APP_VERSION = process.env.NEXT_PUBLIC_APP_VERSION?.trim() || "0.3.0";
 
 /**
  * Guides d'utilisation publiés (PDF) dans le stockage public. Seuls les guides destinés aux réunions sont listés : le
