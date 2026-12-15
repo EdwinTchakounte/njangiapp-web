@@ -63,7 +63,7 @@ export const legalFr: LegalTexts = {
         id: "objet",
         title: "Objet et acceptation",
         body: [
-          "Les présentes conditions d'utilisation et de vente (les « Conditions ») régissent l'accès à NjangiApp et son utilisation. NjangiApp est un service de tenue des cahiers des tontines, associations et réunions : membres, séances, cotisations, tontines, prêts, secours, caisses et comptes rendus. Il est édité par ZAYRA GROUP SARL, Douala, Cameroun, et commercialisé par son enseigne Zayra Technologies (« Zayra », « nous »). Le service comprend le site, l'espace web de chaque réunion et l'application mobile Android.",
+          "Les présentes conditions d'utilisation et de vente (les « Conditions ») régissent l'accès à NjangiApp et son utilisation. NjangiApp est un service de tenue des cahiers des tontines, associations et réunions : membres, séances, cotisations, tontines, prêts, secours, caisses et comptes rendus. Il est édité et développé par Horus-Lab, Douala, Cameroun (« Horus-Lab », « nous »). Le service comprend le site, l'espace web de chaque réunion et l'application mobile Android.",
           "La création d'un compte, l'utilisation du service ou la souscription à un forfait vaut acceptation des présentes Conditions et de la {privacy}. Si vous n'acceptez pas ces Conditions, vous ne devez pas utiliser NjangiApp.",
           "Les informations sur l'éditeur figurent dans les {notice}.",
         ],
@@ -73,15 +73,15 @@ export const legalFr: LegalTexts = {
         title: "NjangiApp ne détient ni ne transfère l'argent des réunions",
         body: [
           "Cette clause est essentielle. NjangiApp enregistre les opérations de la réunion et leurs preuves ; il ne détient, ne reçoit, ne garde ni ne transfère jamais l'argent de la réunion ou de ses membres. Les cotisations, mises, lots, prêts, aides et sorties de caisse sont réglés entre les membres et la réunion, en espèces, par Mobile Money ou par banque, en dehors de NjangiApp.",
-          "Les fonds restent sous la seule responsabilité du bureau de la réunion. Un versement enregistré dans NjangiApp, y compris avec la référence d'une transaction Mobile Money ou la photo d'un reçu, est une écriture saisie par le bureau ou par un membre : Zayra ne vérifie pas que l'argent a réellement été remis.",
-          "Seul l'abonnement de la réunion à NjangiApp est payé à Zayra, dans les conditions prévues ci-dessous.",
+          "Les fonds restent sous la seule responsabilité du bureau de la réunion. Un versement enregistré dans NjangiApp, y compris avec la référence d'une transaction Mobile Money ou la photo d'un reçu, est une écriture saisie par le bureau ou par un membre : Horus-Lab ne vérifie pas que l'argent a réellement été remis.",
+          "Seul l'abonnement de la réunion à NjangiApp est payé à Horus-Lab, dans les conditions prévues ci-dessous.",
         ],
       },
       {
         id: "comptes",
         title: "Comptes et accès",
         body: [
-          "La réunion est ouverte par Zayra, qui invite son président par e-mail. Le bureau invite ensuite les membres qui doivent se connecter. Chaque personne active son compte avec le lien d'invitation, valable pour une durée limitée, et choisit son mot de passe. Un membre peut aussi être enregistré par le bureau sans avoir de compte.",
+          "La réunion est ouverte par Horus-Lab, qui invite son président par e-mail. Le bureau invite ensuite les membres qui doivent se connecter. Chaque personne active son compte avec le lien d'invitation, valable pour une durée limitée, et choisit son mot de passe. Un membre peut aussi être enregistré par le bureau sans avoir de compte.",
           "Vous vous engagez à fournir des informations exactes et à les tenir à jour. Votre compte est personnel : vous ne devez ni le partager ni communiquer votre mot de passe ou votre code PIN de l'application mobile. Vous êtes responsable de l'activité réalisée depuis votre compte et devez nous prévenir sans délai à {email} en cas d'utilisation frauduleuse.",
           "Les droits de chacun dépendent de son rôle dans la réunion (président, vice-président, trésorier, secrétaire, censeur, commissaire aux comptes, adhérent), attribué par le bureau.",
         ],
@@ -99,7 +99,7 @@ export const legalFr: LegalTexts = {
               "attribuer les rôles avec soin et retirer l'accès des personnes qui quittent le bureau ou la réunion.",
             ],
           },
-          "Pour ces données, Zayra agit pour le compte de la réunion et selon ses instructions, comme le précise la {privacy}. Les règles de la réunion (montants, pénalités, ordre de passage, enchères, barème de secours, taux des prêts) sont fixées par la réunion elle-même : NjangiApp les applique telles qu'elles ont été saisies.",
+          "Pour ces données, Horus-Lab agit pour le compte de la réunion et selon ses instructions, comme le précise la {privacy}. Les règles de la réunion (montants, pénalités, ordre de passage, enchères, barème de secours, taux des prêts) sont fixées par la réunion elle-même : NjangiApp les applique telles qu'elles ont été saisies.",
         ],
       },
       {
@@ -108,7 +108,7 @@ export const legalFr: LegalTexts = {
         body: [
           "L'abonnement est payé par la réunion. Le prix dépend de la taille de la réunion : chaque forfait correspond à une tranche de nombre de membres actifs, en paiement mensuel ou annuel. Le contenu, le prix, la durée et la tranche de chaque forfait sont ceux affichés sur la {offers} et récapitulés avant le paiement.",
           "Le palier est déterminé selon le nombre de membres actifs de la réunion. Lorsque la réunion dépasse le plafond de sa tranche, l'ajout de nouveaux membres demande de passer au forfait de la tranche supérieure.",
-          "Les prix sont indiqués en francs CFA (FCFA). Ce sont des prix nets : aucune TVA n'est facturée tant que la société n'y est pas assujettie. Zayra peut modifier ses forfaits et ses prix ; un changement de prix ne s'applique jamais à une période déjà payée.",
+          "Les prix sont indiqués en francs CFA (FCFA). Ce sont des prix nets : aucune TVA n'est facturée tant que l'éditeur n'y est pas assujetti. Horus-Lab peut modifier ses forfaits et ses prix ; un changement de prix ne s'applique jamais à une période déjà payée.",
         ],
       },
       {
@@ -123,7 +123,7 @@ export const legalFr: LegalTexts = {
         id: "paiement",
         title: "Paiement",
         body: [
-          "L'abonnement se paie par MTN Mobile Money ou Orange Money, par l'intermédiaire du prestataire de paiement Tara. Le paiement est validé sur le téléphone du payeur, selon la procédure de son opérateur. Zayra ne reçoit jamais le code secret Mobile Money, ni aucune donnée de carte bancaire.",
+          "L'abonnement se paie par MTN Mobile Money ou Orange Money, par l'intermédiaire du prestataire de paiement Tara. Le paiement est validé sur le téléphone du payeur, selon la procédure de son opérateur. Horus-Lab ne reçoit jamais le code secret Mobile Money, ni aucune donnée de carte bancaire.",
           "Le forfait est activé dès que le paiement est confirmé par le prestataire. Un paiement refusé, annulé ou expiré n'active aucun forfait. La référence de la transaction est conservée comme preuve du paiement.",
         ],
       },
@@ -140,7 +140,7 @@ export const legalFr: LegalTexts = {
         title: "Remboursement",
         body: [
           "Le service est un contenu numérique fourni dès la confirmation du paiement : une fois le forfait activé, la somme versée n'est pas remboursable.",
-          "Par exception, si la réunion ne peut pas utiliser le service pour une raison technique imputable à Zayra et le signale à {email} dans les 7 jours suivant la survenue du problème, Zayra rembourse ou prolonge le forfait d'une durée équivalente à l'interruption.",
+          "Par exception, si la réunion ne peut pas utiliser le service pour une raison technique imputable à Horus-Lab et le signale à {email} dans les 7 jours suivant la survenue du problème, Horus-Lab rembourse ou prolonge le forfait d'une durée équivalente à l'interruption.",
           "En cas de double paiement ou de paiement débité sans activation du forfait, écrivez à {email} en indiquant la référence Mobile Money : nous vérifions la transaction avec le prestataire de paiement et remboursons le paiement en double.",
         ],
       },
@@ -164,7 +164,7 @@ export const legalFr: LegalTexts = {
         id: "propriete",
         title: "Propriété intellectuelle et données de la réunion",
         body: [
-          "La marque NjangiApp, le logo, les textes, les guides et les logiciels appartiennent à ZAYRA GROUP SARL ou à ses concédants. L'abonnement donne à la réunion un droit d'utilisation non exclusif et non transférable du service pendant la durée du forfait. Toute reproduction non autorisée est interdite.",
+          "La marque NjangiApp, le logo, les textes, les guides et les logiciels appartiennent à Horus-Lab ou à ses concédants. L'abonnement donne à la réunion un droit d'utilisation non exclusif et non transférable du service pendant la durée du forfait. Toute reproduction non autorisée est interdite.",
           "Les données saisies par la réunion restent les siennes. Elle peut les consulter et les exporter, notamment sous forme d'états et de comptes rendus en PDF, y compris lorsqu'elle est en lecture seule.",
         ],
       },
@@ -172,7 +172,7 @@ export const legalFr: LegalTexts = {
         id: "disponibilite",
         title: "Disponibilité du service",
         body: [
-          "Zayra est tenue d'une obligation de moyens et fait ses meilleurs efforts pour que NjangiApp soit accessible, sans garantie de disponibilité continue. Le service peut être interrompu pour maintenance, mise à jour, incident ou cause extérieure (réseau, opérateur, hébergeur, électricité).",
+          "Horus-Lab est tenu d'une obligation de moyens et fait ses meilleurs efforts pour que NjangiApp soit accessible, sans garantie de disponibilité continue. Le service peut être interrompu pour maintenance, mise à jour, incident ou cause extérieure (réseau, opérateur, hébergeur, électricité).",
           "L'application mobile garde les saisies hors connexion et les envoie dès que la connexion revient. Une saisie restée sur un téléphone perdu, réinitialisé ou déconnecté avant l'envoi peut être perdue.",
         ],
       },
@@ -180,8 +180,8 @@ export const legalFr: LegalTexts = {
         id: "suspension",
         title: "Suspension et fin du service",
         body: [
-          "En cas de manquement aux présentes Conditions, Zayra informe d'abord le bureau ou la personne concernée, qui peut présenter ses observations, avant toute suspension, sauf urgence ou manquement grave (fraude, atteinte à la sécurité, activité illicite).",
-          "Si Zayra arrête le service sans faute de la réunion, la part du prix correspondant à la période restante est remboursée au prorata, et la réunion peut exporter ses données avant l'arrêt.",
+          "En cas de manquement aux présentes Conditions, Horus-Lab informe d'abord le bureau ou la personne concernée, qui peut présenter ses observations, avant toute suspension, sauf urgence ou manquement grave (fraude, atteinte à la sécurité, activité illicite).",
+          "Si Horus-Lab arrête le service sans faute de la réunion, la part du prix correspondant à la période restante est remboursée au prorata, et la réunion peut exporter ses données avant l'arrêt.",
           "Le bureau peut demander la fermeture de l'espace de la réunion à tout moment en écrivant à {email}. Le sort des données est décrit dans la {privacy}.",
         ],
       },
@@ -189,7 +189,7 @@ export const legalFr: LegalTexts = {
         id: "responsabilite",
         title: "Responsabilité",
         body: [
-          "Dans les limites permises par la loi applicable, Zayra n'est pas responsable :",
+          "Dans les limites permises par la loi applicable, Horus-Lab n'est pas responsable :",
           {
             list: [
               "de la garde, de la remise ou de l'usage de l'argent de la réunion, qui ne passe jamais par NjangiApp ;",
@@ -205,7 +205,7 @@ export const legalFr: LegalTexts = {
         id: "modifications",
         title: "Modification des Conditions",
         body: [
-          "Zayra peut modifier les présentes Conditions, par exemple pour suivre l'évolution du service ou de la réglementation. La date de dernière mise à jour figure en haut de cette page. Les changements importants sont annoncés par e-mail ou dans le service au moins 30 jours avant leur entrée en vigueur, sauf obligation légale ou motif de sécurité imposant un délai plus court.",
+          "Horus-Lab peut modifier les présentes Conditions, par exemple pour suivre l'évolution du service ou de la réglementation. La date de dernière mise à jour figure en haut de cette page. Les changements importants sont annoncés par e-mail ou dans le service au moins 30 jours avant leur entrée en vigueur, sauf obligation légale ou motif de sécurité imposant un délai plus court.",
         ],
       },
       {
@@ -235,15 +235,15 @@ export const legalFr: LegalTexts = {
         id: "responsable",
         title: "Responsable du traitement",
         body: [
-          "NjangiApp est édité par ZAYRA GROUP SARL, société à responsabilité limitée au capital de 900 000 FCFA, siège à Douala (Cameroun), par son enseigne Zayra Technologies. Selon les données, deux situations existent :",
+          "NjangiApp est édité par Horus-Lab, à Douala (Cameroun). Selon les données, deux situations existent :",
           {
             list: [
-              "Données des membres saisies par la réunion (identité, coordonnées, statut, cotisations, versements, prêts, avals, secours, présences, pièces jointes) : la réunion, représentée par son bureau, est responsable du traitement. Zayra agit pour son compte, comme sous-traitant, et selon ses instructions.",
-              "Comptes de connexion, abonnement de la réunion, paiements de l'abonnement, sécurité et journaux techniques : ZAYRA GROUP SARL est responsable du traitement.",
+              "Données des membres saisies par la réunion (identité, coordonnées, statut, cotisations, versements, prêts, avals, secours, présences, pièces jointes) : la réunion, représentée par son bureau, est responsable du traitement. Horus-Lab agit pour son compte, comme sous-traitant, et selon ses instructions.",
+              "Comptes de connexion, abonnement de la réunion, paiements de l'abonnement, sécurité et journaux techniques : Horus-Lab est responsable du traitement.",
             ],
           },
-          "Un membre qui souhaite exercer ses droits sur les données tenues par sa réunion s'adresse d'abord à son bureau. Zayra aide le bureau à y répondre et transmet au bureau toute demande qu'elle reçoit directement.",
-          "Référent pour les données personnelles : ZAYRA GROUP SARL, joignable à {email} (objet : Données personnelles).",
+          "Un membre qui souhaite exercer ses droits sur les données tenues par sa réunion s'adresse d'abord à son bureau. Horus-Lab aide le bureau à y répondre et transmet au bureau toute demande qu'il reçoit directement.",
+          "Référent pour les données personnelles : Horus-Lab, joignable à {email} (objet : Données personnelles).",
         ],
       },
       {
@@ -251,7 +251,7 @@ export const legalFr: LegalTexts = {
         title: "Cadre légal",
         body: [
           "Les données sont traitées conformément à la loi n° 2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel au Cameroun et aux textes pris pour son application.",
-          "ZAYRA GROUP SARL s'engage à accomplir les formalités prévues par cette loi auprès de l'autorité de protection des données et encadre par contrat chaque transfert de données hors du Cameroun.",
+          "Horus-Lab s'engage à accomplir les formalités prévues par cette loi auprès de l'autorité de protection des données et encadre par contrat chaque transfert de données hors du Cameroun.",
         ],
       },
       {
@@ -283,11 +283,11 @@ export const legalFr: LegalTexts = {
               "Tenir les cahiers de la réunion pour son compte : exécution du contrat conclu avec la réunion, selon ses instructions.",
               "Créer et sécuriser les comptes, authentifier les utilisateurs, envoyer les e-mails de service (invitation, réinitialisation du mot de passe) : exécution des {terms}.",
               "Gérer l'abonnement, traiter les paiements et conserver les justificatifs : exécution du contrat et obligations légales, notamment comptables.",
-              "Assurer la sécurité, prévenir la fraude et tenir le journal d'audit : intérêt légitime de Zayra et des réunions à protéger le service et leurs données.",
+              "Assurer la sécurité, prévenir la fraude et tenir le journal d'audit : intérêt légitime de Horus-Lab et des réunions à protéger le service et leurs données.",
               "Envoyer des notifications facultatives, si elles sont proposées : consentement, retirable à tout moment.",
             ],
           },
-          "Zayra n'envoie aucune prospection commerciale sans un consentement distinct et ne vend jamais les données.",
+          "Horus-Lab n'envoie aucune prospection commerciale sans un consentement distinct et ne vend jamais les données.",
         ],
       },
       {
@@ -295,8 +295,8 @@ export const legalFr: LegalTexts = {
         title: "Destinataires et sous-traitants",
         body: [
           "Dans une réunion, chacun voit selon son rôle : les membres du bureau ont accès aux données utiles à leur fonction, un adhérent voit sa propre situation, ses noms, ses prêts et les comptes rendus. Les données d'une réunion ne sont jamais visibles d'une autre réunion.",
-          "Le personnel habilité de Zayra n'accède aux données d'une réunion que pour le support ou la sécurité ; chaque accès du support est inscrit au journal d'audit et visible du président.",
-          "Zayra fait appel aux prestataires suivants, qui traitent les données pour son compte et selon ses instructions :",
+          "Le personnel habilité de Horus-Lab n'accède aux données d'une réunion que pour le support ou la sécurité ; chaque accès du support est inscrit au journal d'audit et visible du président.",
+          "Horus-Lab fait appel aux prestataires suivants, qui traitent les données pour son compte et selon ses instructions :",
           {
             list: [
               "Contabo GmbH (Munich, Allemagne) : hébergement des serveurs, des bases de données et des pièces jointes, dans un centre de données situé au Royaume-Uni.",
@@ -313,7 +313,7 @@ export const legalFr: LegalTexts = {
         title: "Transferts hors du Cameroun",
         body: [
           "Les données sont hébergées hors du Cameroun, au Royaume-Uni, sur les serveurs de Contabo GmbH. Les adresses e-mail des destinataires et le contenu des e-mails de service passent par Brevo, en France.",
-          "Pour encadrer ces transferts, Zayra limite les données transmises au strict nécessaire, chiffre les échanges (HTTPS), restreint l'accès au personnel habilité, encadre chaque prestataire par contrat et accomplit les formalités prévues par la loi n° 2024/017 auprès de l'autorité compétente.",
+          "Pour encadrer ces transferts, Horus-Lab limite les données transmises au strict nécessaire, chiffre les échanges (HTTPS), restreint l'accès au personnel habilité, encadre chaque prestataire par contrat et accomplit les formalités prévues par la loi n° 2024/017 auprès de l'autorité compétente.",
         ],
       },
       {
@@ -337,7 +337,7 @@ export const legalFr: LegalTexts = {
         id: "securite",
         title: "Sécurité",
         body: [
-          "Zayra met en œuvre des mesures techniques et organisationnelles adaptées, notamment :",
+          "Horus-Lab met en œuvre des mesures techniques et organisationnelles adaptées, notamment :",
           {
             list: [
               "chiffrement des échanges (HTTPS) et mots de passe hachés (Argon2) ;",
@@ -348,7 +348,7 @@ export const legalFr: LegalTexts = {
               "accès aux serveurs limité au personnel habilité et sauvegardes régulières.",
             ],
           },
-          "En cas de violation de données susceptible de présenter un risque, Zayra en informe sans délai la réunion concernée et l'autorité compétente, dans les conditions prévues par la loi.",
+          "En cas de violation de données susceptible de présenter un risque, Horus-Lab en informe sans délai la réunion concernée et l'autorité compétente, dans les conditions prévues par la loi.",
         ],
       },
       {
@@ -408,14 +408,13 @@ export const legalFr: LegalTexts = {
         id: "editeur",
         title: "Éditeur",
         body: [
-          "NjangiApp est édité par ZAYRA GROUP SARL. Le produit est commercialisé par son enseigne Zayra Technologies et développé par Horus-Lab, le laboratoire de Zayra Technologies.",
+          "NjangiApp est édité et développé par Horus-Lab.",
           {
             list: [
-              "Raison sociale : ZAYRA GROUP SARL, société à responsabilité limitée au capital de 900 000 FCFA",
+              "Éditeur : Horus-Lab",
               "Siège : Douala, Cameroun",
               "Téléphone : +237 6XX XX XX XX / +237 6YY YY YY YY",
               "E-mail : {email}",
-              "Site du groupe : zayra-technologies.com",
             ],
           },
         ],
@@ -423,7 +422,7 @@ export const legalFr: LegalTexts = {
       {
         id: "publication",
         title: "Directeur de la publication",
-        body: ["Le directeur de la publication est le gérant de ZAYRA GROUP SARL."],
+        body: ["Le directeur de la publication est le responsable de Horus-Lab."],
       },
       {
         id: "hebergeur",
@@ -448,7 +447,7 @@ export const legalFr: LegalTexts = {
         id: "propriete",
         title: "Propriété intellectuelle",
         body: [
-          "La marque NjangiApp, le logo, les textes, contenus, guides et logiciels appartiennent à ZAYRA GROUP SARL ou à ses concédants. Toute reproduction non autorisée est interdite, comme le précisent les {terms}.",
+          "La marque NjangiApp, le logo, les textes, contenus, guides et logiciels appartiennent à Horus-Lab ou à ses concédants. Toute reproduction non autorisée est interdite, comme le précisent les {terms}.",
         ],
       },
       {
@@ -498,7 +497,7 @@ export const legalEn: LegalTexts = {
         id: "objet",
         title: "Purpose and acceptance",
         body: [
-          "These terms of use and sale (the \"Terms\") govern access to and use of NjangiApp. NjangiApp is a record-keeping service for rotating savings groups (tontines), associations and meetings: members, sessions, contributions, tontines, loans, solidarity aid, funds and minutes. It is published by ZAYRA GROUP SARL, Douala, Cameroon, and marketed by its Zayra Technologies brand (\"Zayra\", \"we\"). The service includes the website, each association's web space and the Android mobile app.",
+          "These terms of use and sale (the \"Terms\") govern access to and use of NjangiApp. NjangiApp is a record-keeping service for rotating savings groups (tontines), associations and meetings: members, sessions, contributions, tontines, loans, solidarity aid, funds and minutes. It is published and built by Horus-Lab, Douala, Cameroon (\"Horus-Lab\", \"we\"). The service includes the website, each association's web space and the Android mobile app.",
           "Creating an account, using the service or subscribing to a plan means you accept these Terms and the {privacy}. If you do not accept these Terms, you must not use NjangiApp.",
           "Information about the publisher is set out in the {notice}.",
         ],
@@ -508,15 +507,15 @@ export const legalEn: LegalTexts = {
         title: "NjangiApp never holds or transfers the associations' money",
         body: [
           "This clause is essential. NjangiApp records the association's operations and their evidence; it never holds, receives, keeps or transfers the money of the association or its members. Contributions, stakes, payouts, loans, aid and withdrawals are settled between the members and the association, in cash, by Mobile Money or through a bank, outside NjangiApp.",
-          "The funds remain the sole responsibility of the association's committee. A payment recorded in NjangiApp, including one with a Mobile Money transaction reference or a photo of a receipt, is an entry made by the committee or a member: Zayra does not check that the money was actually handed over.",
-          "Only the association's subscription to NjangiApp is paid to Zayra, under the conditions set out below.",
+          "The funds remain the sole responsibility of the association's committee. A payment recorded in NjangiApp, including one with a Mobile Money transaction reference or a photo of a receipt, is an entry made by the committee or a member: Horus-Lab does not check that the money was actually handed over.",
+          "Only the association's subscription to NjangiApp is paid to Horus-Lab, under the conditions set out below.",
         ],
       },
       {
         id: "comptes",
         title: "Accounts and access",
         body: [
-          "The association is opened by Zayra, which invites its president by email. The committee then invites the members who need to sign in. Each person activates their account with the invitation link, valid for a limited time, and chooses a password. A member may also be recorded by the committee without having an account.",
+          "The association is opened by Horus-Lab, which invites its president by email. The committee then invites the members who need to sign in. Each person activates their account with the invitation link, valid for a limited time, and chooses a password. A member may also be recorded by the committee without having an account.",
           "You undertake to provide accurate information and keep it up to date. Your account is personal: you must not share it or disclose your password or your mobile app PIN. You are responsible for activity carried out from your account and must tell us without delay at {email} if it is used fraudulently.",
           "Each person's rights depend on their role in the association (president, vice-president, treasurer, secretary, censor, auditor, member), assigned by the committee.",
         ],
@@ -534,7 +533,7 @@ export const legalEn: LegalTexts = {
               "to assign roles with care and remove access for people who leave the committee or the association.",
             ],
           },
-          "For this data, Zayra acts on behalf of the association and on its instructions, as set out in the {privacy}. The association's rules (amounts, penalties, rotation order, auctions, aid scale, loan rates) are set by the association itself: NjangiApp applies them as they have been entered.",
+          "For this data, Horus-Lab acts on behalf of the association and on its instructions, as set out in the {privacy}. The association's rules (amounts, penalties, rotation order, auctions, aid scale, loan rates) are set by the association itself: NjangiApp applies them as they have been entered.",
         ],
       },
       {
@@ -543,7 +542,7 @@ export const legalEn: LegalTexts = {
         body: [
           "The subscription is paid by the association. The price depends on the size of the association: each plan matches a band of active members, paid monthly or yearly. The content, price, duration and band of each plan are those shown on the {offers} and summarised before payment.",
           "The band is set by the number of active members of the association. When the association goes over the ceiling of its band, adding new members requires moving to the plan for the next band.",
-          "Prices are shown in CFA francs (FCFA). They are net prices: no VAT is charged while the company is not registered for it. Zayra may change its plans and prices; a price change never applies to a period already paid.",
+          "Prices are shown in CFA francs (FCFA). They are net prices: no VAT is charged while the publisher is not registered for it. Horus-Lab may change its plans and prices; a price change never applies to a period already paid.",
         ],
       },
       {
@@ -558,7 +557,7 @@ export const legalEn: LegalTexts = {
         id: "paiement",
         title: "Payment",
         body: [
-          "The subscription is paid by MTN Mobile Money or Orange Money, through the payment provider Tara. The payment is approved on the payer's phone, following their operator's procedure. Zayra never receives the Mobile Money PIN or any bank card data.",
+          "The subscription is paid by MTN Mobile Money or Orange Money, through the payment provider Tara. The payment is approved on the payer's phone, following their operator's procedure. Horus-Lab never receives the Mobile Money PIN or any bank card data.",
           "The plan is activated as soon as the payment is confirmed by the provider. A refused, cancelled or expired payment activates no plan. The transaction reference is kept as proof of payment.",
         ],
       },
@@ -575,7 +574,7 @@ export const legalEn: LegalTexts = {
         title: "Refunds",
         body: [
           "The service is digital content supplied as soon as payment is confirmed: once the plan is activated, the amount paid is not refundable.",
-          "As an exception, if the association cannot use the service for a technical reason attributable to Zayra and reports it to {email} within 7 days of the problem occurring, Zayra refunds or extends the plan by a period equal to the interruption.",
+          "As an exception, if the association cannot use the service for a technical reason attributable to Horus-Lab and reports it to {email} within 7 days of the problem occurring, Horus-Lab refunds or extends the plan by a period equal to the interruption.",
           "In the event of a double payment, or a payment debited without the plan being activated, email {email} with the Mobile Money reference: we check the transaction with the payment provider and refund the duplicate payment.",
         ],
       },
@@ -599,7 +598,7 @@ export const legalEn: LegalTexts = {
         id: "propriete",
         title: "Intellectual property and the association's data",
         body: [
-          "The NjangiApp trade mark, logo, texts, guides and software belong to ZAYRA GROUP SARL or its licensors. The subscription gives the association a non-exclusive, non-transferable right to use the service for the duration of the plan. Any unauthorised reproduction is prohibited.",
+          "The NjangiApp trade mark, logo, texts, guides and software belong to Horus-Lab or its licensors. The subscription gives the association a non-exclusive, non-transferable right to use the service for the duration of the plan. Any unauthorised reproduction is prohibited.",
           "The data entered by the association remains its own. It may view and export it, in particular as statements and minutes in PDF, including while it is read-only.",
         ],
       },
@@ -607,7 +606,7 @@ export const legalEn: LegalTexts = {
         id: "disponibilite",
         title: "Service availability",
         body: [
-          "Zayra is bound by an obligation of means and makes its best efforts to keep NjangiApp available, without any guarantee of continuous availability. The service may be interrupted for maintenance, updates, incidents or external causes (network, operator, host, electricity).",
+          "Horus-Lab is bound by an obligation of means and makes its best efforts to keep NjangiApp available, without any guarantee of continuous availability. The service may be interrupted for maintenance, updates, incidents or external causes (network, operator, host, electricity).",
           "The mobile app keeps entries offline and sends them as soon as the connection returns. An entry left on a phone that is lost, reset or signed out before sending may be lost.",
         ],
       },
@@ -615,8 +614,8 @@ export const legalEn: LegalTexts = {
         id: "suspension",
         title: "Suspension and end of service",
         body: [
-          "In the event of a breach of these Terms, Zayra first informs the committee or the person concerned, who may present their observations, before any suspension, except in an emergency or a serious breach (fraud, security breach, unlawful activity).",
-          "If Zayra ends the service through no fault of the association, the part of the price for the remaining period is refunded pro rata, and the association may export its data before the service ends.",
+          "In the event of a breach of these Terms, Horus-Lab first informs the committee or the person concerned, who may present their observations, before any suspension, except in an emergency or a serious breach (fraud, security breach, unlawful activity).",
+          "If Horus-Lab ends the service through no fault of the association, the part of the price for the remaining period is refunded pro rata, and the association may export its data before the service ends.",
           "The committee may ask for the association's space to be closed at any time by emailing {email}. What happens to the data is described in the {privacy}.",
         ],
       },
@@ -624,7 +623,7 @@ export const legalEn: LegalTexts = {
         id: "responsabilite",
         title: "Liability",
         body: [
-          "To the extent permitted by applicable law, Zayra is not liable for:",
+          "To the extent permitted by applicable law, Horus-Lab is not liable for:",
           {
             list: [
               "the custody, handing over or use of the association's money, which never goes through NjangiApp;",
@@ -633,14 +632,14 @@ export const legalEn: LegalTexts = {
               "interruptions caused by the network, the operator, the payment provider or the user's device.",
             ],
           },
-          "Where Zayra is liable, its liability is limited to the amount paid by the association in the 12 months before the event giving rise to the damage, except in the case of gross negligence or wilful misconduct and subject to mandatory legal provisions.",
+          "Where Horus-Lab is liable, its liability is limited to the amount paid by the association in the 12 months before the event giving rise to the damage, except in the case of gross negligence or wilful misconduct and subject to mandatory legal provisions.",
         ],
       },
       {
         id: "modifications",
         title: "Changes to these Terms",
         body: [
-          "Zayra may change these Terms, for example to follow changes in the service or in the law. The date of the last update appears at the top of this page. Significant changes are announced by email or in the service at least 30 days before they take effect, unless a legal obligation or a security reason requires a shorter notice.",
+          "Horus-Lab may change these Terms, for example to follow changes in the service or in the law. The date of the last update appears at the top of this page. Significant changes are announced by email or in the service at least 30 days before they take effect, unless a legal obligation or a security reason requires a shorter notice.",
         ],
       },
       {
@@ -669,15 +668,15 @@ export const legalEn: LegalTexts = {
         id: "responsable",
         title: "Data controller",
         body: [
-          "NjangiApp is published by ZAYRA GROUP SARL, a limited liability company with a share capital of 900,000 FCFA, registered office in Douala (Cameroon), through its Zayra Technologies brand. Depending on the data, there are two situations:",
+          "NjangiApp is published by Horus-Lab, in Douala (Cameroon). Depending on the data, there are two situations:",
           {
             list: [
-              "Members' data entered by the association (identity, contact details, status, contributions, payments, loans, guarantees, solidarity aid, attendance, attachments): the association, represented by its committee, is the data controller. Zayra acts on its behalf, as a processor, and on its instructions.",
-              "Sign-in accounts, the association's subscription, subscription payments, security and technical logs: ZAYRA GROUP SARL is the data controller.",
+              "Members' data entered by the association (identity, contact details, status, contributions, payments, loans, guarantees, solidarity aid, attendance, attachments): the association, represented by its committee, is the data controller. Horus-Lab acts on its behalf, as a processor, and on its instructions.",
+              "Sign-in accounts, the association's subscription, subscription payments, security and technical logs: Horus-Lab is the data controller.",
             ],
           },
-          "A member who wishes to exercise their rights over data kept by their association should first contact its committee. Zayra helps the committee to respond and forwards to the committee any request it receives directly.",
-          "Personal data contact: ZAYRA GROUP SARL, at {email} (subject: Personal data).",
+          "A member who wishes to exercise their rights over data kept by their association should first contact its committee. Horus-Lab helps the committee to respond and forwards to the committee any request it receives directly.",
+          "Personal data contact: Horus-Lab, at {email} (subject: Personal data).",
         ],
       },
       {
@@ -685,7 +684,7 @@ export const legalEn: LegalTexts = {
         title: "Legal framework",
         body: [
           "Data is processed in accordance with Law No. 2024/017 of 23 December 2024 on the protection of personal data in Cameroon and its implementing texts.",
-          "ZAYRA GROUP SARL undertakes to complete the formalities required by this law with the data protection authority and covers every transfer of data outside Cameroon by contract.",
+          "Horus-Lab undertakes to complete the formalities required by this law with the data protection authority and covers every transfer of data outside Cameroon by contract.",
         ],
       },
       {
@@ -717,11 +716,11 @@ export const legalEn: LegalTexts = {
               "Keeping the association's records on its behalf: performance of the contract with the association, on its instructions.",
               "Creating and securing accounts, authenticating users, sending service emails (invitation, password reset): performance of the {terms}.",
               "Managing the subscription, processing payments and keeping receipts: performance of the contract and legal obligations, in particular accounting.",
-              "Ensuring security, preventing fraud and keeping the audit log: legitimate interest of Zayra and the associations in protecting the service and their data.",
+              "Ensuring security, preventing fraud and keeping the audit log: legitimate interest of Horus-Lab and the associations in protecting the service and their data.",
               "Sending optional notifications, if offered: consent, which can be withdrawn at any time.",
             ],
           },
-          "Zayra sends no marketing without separate consent and never sells data.",
+          "Horus-Lab sends no marketing without separate consent and never sells data.",
         ],
       },
       {
@@ -729,8 +728,8 @@ export const legalEn: LegalTexts = {
         title: "Recipients and processors",
         body: [
           "Within an association, each person sees according to their role: committee members can access the data needed for their function, a member sees their own position, their shares, their loans and the minutes. One association's data is never visible to another association.",
-          "Authorised Zayra staff access an association's data only for support or security; each support access is recorded in the audit log and visible to the president.",
-          "Zayra uses the following providers, who process data on its behalf and on its instructions:",
+          "Authorised Horus-Lab staff access an association's data only for support or security; each support access is recorded in the audit log and visible to the president.",
+          "Horus-Lab uses the following providers, who process data on its behalf and on its instructions:",
           {
             list: [
               "Contabo GmbH (Munich, Germany): hosting of servers, databases and attachments, in a data centre located in the United Kingdom.",
@@ -747,7 +746,7 @@ export const legalEn: LegalTexts = {
         title: "Transfers outside Cameroon",
         body: [
           "Data is hosted outside Cameroon, in the United Kingdom, on Contabo GmbH's servers. Recipients' email addresses and the content of service emails go through Brevo, in France.",
-          "To safeguard these transfers, Zayra limits the data transmitted to what is strictly necessary, encrypts exchanges (HTTPS), restricts access to authorised staff, binds each provider by contract and completes the formalities required by Law No. 2024/017 with the competent authority.",
+          "To safeguard these transfers, Horus-Lab limits the data transmitted to what is strictly necessary, encrypts exchanges (HTTPS), restricts access to authorised staff, binds each provider by contract and completes the formalities required by Law No. 2024/017 with the competent authority.",
         ],
       },
       {
@@ -771,7 +770,7 @@ export const legalEn: LegalTexts = {
         id: "securite",
         title: "Security",
         body: [
-          "Zayra applies appropriate technical and organisational measures, in particular:",
+          "Horus-Lab applies appropriate technical and organisational measures, in particular:",
           {
             list: [
               "encrypted exchanges (HTTPS) and hashed passwords (Argon2);",
@@ -782,7 +781,7 @@ export const legalEn: LegalTexts = {
               "server access limited to authorised staff and regular backups.",
             ],
           },
-          "In the event of a data breach likely to present a risk, Zayra informs the association concerned and the competent authority without delay, under the conditions laid down by law.",
+          "In the event of a data breach likely to present a risk, Horus-Lab informs the association concerned and the competent authority without delay, under the conditions laid down by law.",
         ],
       },
       {
@@ -841,14 +840,13 @@ export const legalEn: LegalTexts = {
         id: "editeur",
         title: "Publisher",
         body: [
-          "NjangiApp is published by ZAYRA GROUP SARL. The product is marketed by its Zayra Technologies brand and built by Horus-Lab, the Zayra Technologies lab.",
+          "NjangiApp is published and built by Horus-Lab.",
           {
             list: [
-              "Company name: ZAYRA GROUP SARL, limited liability company (SARL) with a share capital of 900,000 FCFA",
+              "Publisher: Horus-Lab",
               "Registered office: Douala, Cameroon",
               "Phone: +237 6XX XX XX XX / +237 6YY YY YY YY",
               "Email: {email}",
-              "Group website: zayra-technologies.com",
             ],
           },
         ],
@@ -856,7 +854,7 @@ export const legalEn: LegalTexts = {
       {
         id: "publication",
         title: "Publication director",
-        body: ["The publication director is the manager (gérant) of ZAYRA GROUP SARL."],
+        body: ["The publication director is the head of Horus-Lab."],
       },
       {
         id: "hebergeur",
@@ -881,7 +879,7 @@ export const legalEn: LegalTexts = {
         id: "propriete",
         title: "Intellectual property",
         body: [
-          "The NjangiApp trade mark, logo, texts, content, guides and software belong to ZAYRA GROUP SARL or its licensors. Any unauthorised reproduction is prohibited, as set out in the {terms}.",
+          "The NjangiApp trade mark, logo, texts, content, guides and software belong to Horus-Lab or its licensors. Any unauthorised reproduction is prohibited, as set out in the {terms}.",
         ],
       },
       {

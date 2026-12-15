@@ -174,7 +174,7 @@ export function LegalLinks({ className, linkClassName }: { className?: string; l
   );
 }
 
-/** Ligne d'identité : « NjangiApp est un produit de ZAYRA GROUP SARL… » (identite.json, pied_de_page). */
+/** Ligne d'identité : « NjangiApp est édité et développé par Horus-Lab… ». */
 export function identityLine(locale: "fr" | "en"): string {
   return fmt(IDENTITE.piedDePage[locale], { produit: PRODUIT });
 }

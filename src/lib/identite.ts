@@ -1,44 +1,34 @@
-/**
- * Bloc d'identité commun des vitrines (copie de zayra-baobab/packages/vitrines/socle/identite.json, ZT-VIT-002 règle C3
- * et ZG-JUR-010 § 1 et 2). Les champs encore inconnus (RCCM, NIU) valent null et ne sont jamais affichés.
- */
+/** Identité de l'éditeur du site : pied de page, coordonnées et mentions légales. */
 import type { Locale } from "@/lib/routing";
 
 export const IDENTITE = {
-  raisonSociale: "ZAYRA GROUP SARL",
-  forme: { fr: "société à responsabilité limitée", en: "limited liability company (SARL)" },
-  capital: "900 000 FCFA",
+  raisonSociale: "Horus-Lab",
   siege: { fr: "Douala, Cameroun", en: "Douala, Cameroon" },
-  rccm: null as string | null,
-  niu: null as string | null,
-  enseigne: "Zayra Technologies",
-  laboratoire: "Horus-Lab",
   telephones: ["+237 6XX XX XX XX", "+237 6YY YY YY YY"],
   telephonesLiens: ["tel:+237600000000", "tel:+237600000001"],
   email: "contact@example.org",
-  siteGroupe: "https://zayra-technologies.com",
   hebergeur: { nom: "Contabo GmbH", adresse: "Welfenstrasse 22, 81541 Munich, Allemagne", serveurs: { fr: "Royaume-Uni", en: "United Kingdom" } },
   piedDePage: {
-    fr: "{produit} est un produit de ZAYRA GROUP SARL, Douala, Cameroun, commercialisé par son enseigne Zayra Technologies et développé par Horus-Lab, son laboratoire.",
-    en: "{produit} is a product of ZAYRA GROUP SARL, Douala, Cameroon, marketed by its Zayra Technologies brand and built by Horus-Lab, its lab.",
+    fr: "{produit} est édité et développé par Horus-Lab, Douala, Cameroun.",
+    en: "{produit} is published and built by Horus-Lab, Douala, Cameroon.",
   },
   liensLegaux: {
     fr: { mentions: "Mentions légales", conditions: "Conditions d'utilisation et de vente", confidentialite: "Confidentialité" },
     en: { mentions: "Legal notice", conditions: "Terms of use and sale", confidentialite: "Privacy" },
   },
-  copyright: "© {annee} ZAYRA GROUP SARL",
+  copyright: "© {annee} Horus-Lab",
 } as const;
 
 export const PRODUIT = "NjangiApp";
 
-/** Année du copyright : celle de la publication des textes (identite.json). */
+/** Année du copyright : celle de la publication des textes. */
 export const ANNEE_COPYRIGHT = 2026;
 
 /** Projet de textes tant que RCCM, NIU, directeur de la publication nommé et avis du juriste manquent. */
 export const LEGAL_DRAFT = true;
 
 /** Date de dernière mise à jour des textes juridiques. */
-export const LEGAL_UPDATED = "2026-11-14";
+export const LEGAL_UPDATED = "2026-12-15";
 
 export type LegalKind = "notice" | "terms" | "privacy";
 
